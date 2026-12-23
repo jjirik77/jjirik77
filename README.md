@@ -30,7 +30,7 @@ Courses, studios and workshops that help educators in every discipline teach wit
 | [Mastering AI Automation](https://jjirik77.github.io/agent_ai/) | Bots, agents and agentic browsers: a professional development course with lessons and activities. |
 | [AI-Resilient Assignments Workshop](https://jjirik77.github.io/ai_resistant/) | Design assessments that hold up to AI, with discipline-specific master trainers, the AIAS framework and policy tools. |
 | [AI Assistants & Knowledge Systems](https://jjirik77.github.io/scc/) | Mini-course lesson on what AI assistants are, with a guided reflection activity. |
-| [The AI Co-Pilot](https://jjirik77.github.io/AI_Math/) | Keynote resources on AI as a co-pilot for mathematics teaching. |
+| [Faculty AI Talks](https://jjirik77.github.io/faculty_ai/) | Keynote and briefing resources: AI as a co-pilot for mathematics teaching, and the AI horizon for 2026. |
 
 ### Teaching tools
 Ready-to-use builders and references. Open one and have something for your class in minutes. [All repositories in this collection](https://github.com/jjirik77?tab=repositories&q=topic%3Ateaching-tools).
@@ -39,7 +39,8 @@ Ready-to-use builders and references. Open one and have something for your class
 |---|---|
 | [Faculty Prompt Builder](https://jjirik77.github.io/education/) | Step-by-step builder that turns your audience, subject, outcomes, materials and teaching approach into ready-to-use AI prompts for developing course content. |
 | [Cybersecurity Case Study Builder](https://jjirik77.github.io/education/) | Build realistic, classroom-ready cybersecurity case studies step by step. |
-| [AI Educational Library](https://jjirik77.github.io/AI_Resources/) | Curated guides to ChatGPT, Claude, Copilot, Gemini, Perplexity and more, with a comparative analysis and AI ethics. |
+| [AI Tools Guides](https://jjirik77.github.io/ai_tools/) | Hands-on guides to ChatGPT, Claude, Copilot, Gemini, Perplexity and more, agentic browsers, ethical AI in education and the state of AI. |
+| [Subject Lessons](https://jjirik77.github.io/subject_lessons/) | Interactive lessons for psychology, sociology, English, the arts, economics and CTE, plus a classroom timer. |
 
 ### Cybersecurity for students
 Hands-on labs and career exploration tools students can use on their own or in class. [All repositories in this collection](https://github.com/jjirik77?tab=repositories&q=topic%3Acyber-students).
@@ -47,7 +48,7 @@ Hands-on labs and career exploration tools students can use on their own or in c
 | Site | Description |
 |---|---|
 | [CompTIA Linux+ Interactive Labs](https://jjirik77.github.io/linux/) | Chapter-by-chapter labs covering editors, users, files, permissions, storage, processes, scripting, networking and troubleshooting. |
-| [Secure Coding](https://jjirik77.github.io/sec_code/) | Interactive lessons on applying cybersecurity principles to programming, app security and privacy. |
+| [Cybersecurity Labs](https://jjirik77.github.io/cyber_labs/) | Secure coding, app security and privacy, a security operations center shift, and digital provenance. |
 | [Cybersecurity Career Awareness Toolkit](https://jjirik77.github.io/ccaei/) | Career exploration toolkits for students and advisors, with baseline and high-stakes career assessments. |
 
 ### AI for students
@@ -56,16 +57,14 @@ Courses, simulations and study tools that teach how AI works and how to use it r
 | Site | Description |
 |---|---|
 | [AI Fundamentals (College Orientation 101)](https://jjirik77.github.io/ai_101/) | One-credit, 16-hour course for new college students: AI overview, prompt engineering, data validation and AI ethics, with interactive activities, fillable workbooks, graded labs and slide decks. No AI account needed. |
-| [RING AI Curriculum Interactives](https://jjirik77.github.io/ring_ai/) | High school AI labs: be the algorithm, classify wildlife, test similarity, judge a Turing test and run an ethics autopsy. |
-| [AI Concepts Study Tools](https://jjirik77.github.io/azure/) | Interactive guides to computer vision, OCR, image processing, AI ethics and C2PA digital provenance. |
-| [Classroom AI Lessons](https://jjirik77.github.io/class/) | Tokens and context limits, the state of AI in 2026, plus discipline demos in HVAC, economics and grammar. |
+| [RING AI Interactives](https://jjirik77.github.io/#disc/d-stem) | RING AI (Region Investing in Next Generation): 15 hands-on AI labs for high school and first-year college students. |
+| [AI Concept Labs](https://jjirik77.github.io/ai_labs/) | An overview of AI, tokens and context windows, computer vision, image processing, OCR and AI ethics. |
 
 ### Programs & impact
 Program hubs, impact dashboards, roadmaps and research instruments for EPNC and partner initiatives. [All repositories in this collection](https://github.com/jjirik77?tab=repositories&q=topic%3Aprograms-impact).
 
 | Site | Description |
 |---|---|
-| [The AI-Ready Educator](https://jjirik77.github.io/EPNC/) | EPNC hub of interactive guides, classroom-ready tools and faculty-built repositories. |
 | [Impact Dashboards & Instruments](https://jjirik77.github.io/reports/) | Interactive dashboards for EPNC, RAMPS and AI-for-educators workshops, plus the NICE applicability workbench. |
 | [National Cyber League Roadmap](https://jjirik77.github.io/ncl/) | Strategic roadmap for the National Cyber League, 2026–2029. |
 
