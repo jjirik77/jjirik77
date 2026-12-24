@@ -28,7 +28,7 @@ Courses, studios and workshops that help educators in every discipline teach wit
 | [Faculty AI Integration Studio](https://jjirik77.github.io/ai-ed/) | Eight-week, research-based studio. Each participant redesigns one real course and leaves with a pilot-ready AI integration portfolio. |
 | [AI for Educators: 5-Day Intensive](https://jjirik77.github.io/ai_ncyte/) | Five-day intensive with NCyTE and EPNC on using AI in teaching and learning, with generators for activities, case studies and graphics. |
 | [Mastering AI Automation](https://jjirik77.github.io/agent_ai/) | Bots, agents and agentic browsers: a professional development course with lessons and activities. |
-| [AI-Resilient Assignments Workshop](https://jjirik77.github.io/ai_resistant/) | Design assessments that hold up to AI, with discipline-specific master trainers, the AIAS framework and policy tools. |
+| [AI-Resilient Assignments Workshop](https://jjirik77.github.io/ai_resistant/cyad.html) | Design assessments that hold up to AI, with the AIAS framework, assignment strategies and implementation planning. |
 | [AI Assistants & Knowledge Systems](https://jjirik77.github.io/scc/) | Mini-course lesson on what AI assistants are, with a guided reflection activity. |
 | [Faculty AI Talks](https://jjirik77.github.io/faculty_ai/) | Keynote and briefing resources: AI as a co-pilot for mathematics teaching, and the AI horizon for 2026. |
 
